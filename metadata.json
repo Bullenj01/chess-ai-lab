@@ -1,0 +1,6 @@
+{
+  "name": "Wizard Chess",
+  "description": "A 3D battle chess game set in a torch-lit stone dungeon chamber with procedural stone pieces, non-repetitive combat choreography, and rigid-body shattering physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
